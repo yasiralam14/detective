@@ -1,0 +1,452 @@
+[
+  {
+    "id": 0,
+    "suspect": "Mrs. Peacock",
+    "location": "Ballroom",
+    "crime": "the theft of the ancient Ballroom Opus Manuscript",
+    "clue": "Peacock Feather",
+    "clue_detail": "The peacock feather is a vibrant shade of blue with iridescent green tips, and it bears a small, barely noticeable, silver clasp near its base.",
+    "logic": "The Peacock Feather belongs to Mrs. Peacock."
+  },
+  {
+    "id": 1,
+    "suspect": "Dr. Black",
+    "location": "Ballroom",
+    "crime": "the theft of the Royal Crown",
+    "clue": "Surgical Mask",
+    "clue_detail": "A pristine surgical mask, slightly stained with a dark red substance near the mouth area, hangs loosely on a decorative hook near the ballroom's entrance.",
+    "logic": "The Surgical Mask belongs to Dr. Black."
+  },
+  {
+    "id": 2,
+    "suspect": "Mrs. Peacock",
+    "location": "Library",
+    "crime": "the theft of a rare, ancient manuscript",
+    "clue": "Blue Fan",
+    "clue_detail": "The blue fan has intricate gold leaf designs and a slight bend in one of its ribs, as if it was hastily used to shield something from view.",
+    "logic": "The Blue Fan belongs to Mrs. Peacock."
+  },
+  {
+    "id": 3,
+    "suspect": "Count Victor",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient Scepter of Kings",
+    "clue": "Cane with Bat Head",
+    "clue_detail": "The cane has a bat head carved from dark mahogany, its eyes are polished obsidian chips, and it holds a single, deep scratch running down its spine.",
+    "logic": "The Cane with Bat Head belongs to Count Victor."
+  },
+  {
+    "id": 4,
+    "suspect": "Prof. Plum",
+    "location": "Billiard Room",
+    "crime": "the theft of the ancient Royal Map",
+    "clue": "Rare Book",
+    "clue_detail": "A rare book with leather bindings, embossed with gold leaf, lies open to a page torn at the corner, revealing the edges of a hidden map underneath.",
+    "logic": "The Rare Book belongs to Prof. Plum."
+  },
+  {
+    "id": 5,
+    "suspect": "Count Victor",
+    "location": "Billiard Room",
+    "crime": "the theft of the Royal Map",
+    "clue": "Velvet Cape",
+    "clue_detail": "The velvet cape has a subtle sheen and a small, embroidered emblem of a royal crest near the collar.",
+    "logic": "The Velvet Cape belongs to Count Victor."
+  },
+  {
+    "id": 6,
+    "suspect": "Mr. Green",
+    "location": "Library",
+    "crime": "the theft of the ancient Codex of Mysteries",
+    "clue": "Emerald Ring",
+    "clue_detail": "The emerald ring is intricately carved with mythical creatures and has a small, almost imperceptible scratch on its surface, as if it had been used to pry something open.",
+    "logic": "The Emerald Ring belongs to Mr. Green."
+  },
+  {
+    "id": 7,
+    "suspect": "Mr. Green",
+    "location": "Billiard Room",
+    "crime": "the theft of the ancient Emerald Ring, a family heirloom",
+    "clue": "Emerald Ring",
+    "clue_detail": "An emerald ring with a deep green stone, slightly asymmetrical in cut, found partially buried under chalk dust on the edge of the billiard table.",
+    "logic": "The Emerald Ring belongs to Mr. Green."
+  },
+  {
+    "id": 8,
+    "suspect": "Madame Rose",
+    "location": "Library",
+    "crime": "the theft of the ancient, enchanted Book of Shadows",
+    "clue": "Crystal Ball",
+    "clue_detail": "The crystal ball is a deep, opaque purple, with a smoky swirl that flashes briefly when disturbed, resting on a tarnished silver stand.",
+    "logic": "The Crystal Ball belongs to Madame Rose."
+  },
+  {
+    "id": 9,
+    "suspect": "Mr. Green",
+    "location": "Ballroom",
+    "crime": "the theft of the ancient Royal Map",
+    "clue": "Green Fabric",
+    "clue_detail": "A small, emerald green fabric fragment with an intricate paisley pattern, found snagged on a decorative chandelier in the Ballroom.",
+    "logic": "The Green Fabric belongs to Mr. Green."
+  },
+  {
+    "id": 10,
+    "suspect": "General Rust",
+    "location": "Kitchen",
+    "crime": "the theft of the Royal Map, a detailed chart used to navigate the ancient underground tunnels of the kingdom",
+    "clue": "Old Map",
+    "clue_detail": "The old map is tattered at the edges, with faded ink markings, and a peculiar X marked in a red wax seal at the bottom right corner.",
+    "logic": "The Old Map belongs to General Rust."
+  },
+  {
+    "id": 11,
+    "suspect": "Mrs. Peacock",
+    "location": "Ballroom",
+    "crime": "the theft of the priceless Starlight Diamond",
+    "clue": "Silver Mirror",
+    "clue_detail": "A silver mirror with intricate, filigree borders and a single, noticeable scratch running diagonally across its surface, as if hastily wiped by someone in a rush.",
+    "logic": "The Silver Mirror belongs to Mrs. Peacock."
+  },
+  {
+    "id": 12,
+    "suspect": "General Rust",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient Conservatory Codex",
+    "clue": "Rusted Key",
+    "clue_detail": "The rusted key is encrusted with dark, earthy residue, hinting at long-term exposure to the elements within the Conservatory.",
+    "logic": "The Rusted Key belongs to General Rust."
+  },
+  {
+    "id": 13,
+    "suspect": "General Rust",
+    "location": "Kitchen",
+    "crime": "the theft of the ancient family silverware",
+    "clue": "Iron Shaving",
+    "clue_detail": "They are thin, silvery, and almost hair-like, scattered on the floor near the kitchen window, as if blown there by a gust of wind.",
+    "logic": "The Iron Shaving belongs to General Rust."
+  },
+  {
+    "id": 14,
+    "suspect": "Prof. Plum",
+    "location": "Cellar",
+    "crime": "the theft of an ancient manuscript",
+    "clue": "Purple Ink",
+    "clue_detail": "A small vial with a dried droplet of vibrant purple ink, partially embedded in the damp earth of the cellar floor.",
+    "logic": "The Purple Ink belongs to Prof. Plum."
+  },
+  {
+    "id": 15,
+    "suspect": "Madame Rose",
+    "location": "Library",
+    "crime": "the theft of the ancient Codex of Shadows",
+    "clue": "Tarot Card",
+    "clue_detail": "The tarot card is the Death card, its edges worn from frequent use, with a faded ink stain in the lower right corner.",
+    "logic": "The Tarot Card belongs to Madame Rose."
+  },
+  {
+    "id": 16,
+    "suspect": "Miss Scarlet",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient Ruby Amulet",
+    "clue": "Red Scarf",
+    "clue_detail": "A vibrant red scarf with intricate silver embroidery, caught on a shrubbery thorn, glistens in the moonlight.",
+    "logic": "The Red Scarf belongs to Miss Scarlet."
+  },
+  {
+    "id": 17,
+    "suspect": "Lady Grey",
+    "location": "Library",
+    "crime": "the theft of the ancient, enchanted Grimoire of Shadows",
+    "clue": "Lace Handkerchief",
+    "clue_detail": "The lace handkerchief is intricately embroidered with silver thread, depicting a weeping willow tree, and it carries a faint scent of lavender.",
+    "logic": "The Lace Handkerchief belongs to Lady Grey."
+  },
+  {
+    "id": 18,
+    "suspect": "Lady Grey",
+    "location": "Attic",
+    "crime": "the theft of the ancient Grey Sapphire",
+    "clue": "Grey Silk",
+    "clue_detail": "A piece of grey silk, delicately embroidered with a crescent moon, snagged on a loose nail in the attic wall.",
+    "logic": "The Grey Silk belongs to Lady Grey."
+  },
+  {
+    "id": 19,
+    "suspect": "Madame Rose",
+    "location": "Garden",
+    "crime": "the theft of the ancient Garden of Secrets map",
+    "clue": "Tarot Card",
+    "clue_detail": "A tarot card, the Death card, lies hidden among the withered roses, its edges frayed and stained with dew, showing a skeletal figure riding a pale horse under a blood-red moon.",
+    "logic": "The Tarot Card belongs to Madame Rose."
+  },
+  {
+    "id": 20,
+    "suspect": "Count Victor",
+    "location": "Garden",
+    "crime": "the theft of the ancient Garden Codex",
+    "clue": "Monocle",
+    "clue_detail": "They are thick, circular frames with a crack in the left lens, hinting at a past mishap that perhaps Count Victor encountered while hastily examining the Garden Codex.",
+    "logic": "The Monocle belongs to Count Victor."
+  },
+  {
+    "id": 21,
+    "suspect": "Count Victor",
+    "location": "Cellar",
+    "crime": "the theft of the ancient Scepter of Eldoria",
+    "clue": "Velvet Cape",
+    "clue_detail": "The velvet cape is a deep, royal purple, embroidered with silver threads that form an intricate pattern of stars and moons, and it carries a faint scent of lavender.",
+    "logic": "The Velvet Cape belongs to Count Victor."
+  },
+  {
+    "id": 22,
+    "suspect": "Mrs. Peacock",
+    "location": "Garden",
+    "crime": "the theft of the ancient Garden Key",
+    "clue": "Peacock Feather",
+    "clue_detail": "The Peacock Feather is unusually large, with a vibrant metallic sheen, and has a small, ornate clasp shaped like a crest near the quill end.",
+    "logic": "The Peacock Feather belongs to Mrs. Peacock."
+  },
+  {
+    "id": 23,
+    "suspect": "Col. Mustard",
+    "location": "Kitchen",
+    "crime": "the theft of the ancient Scepter of Kings",
+    "clue": "Yellow Glove",
+    "clue_detail": "They are worn, yellow-gold gloves, with a distinctive mustard stain on the left hand's thumb.",
+    "logic": "The Yellow Glove belongs to Col. Mustard."
+  },
+  {
+    "id": 24,
+    "suspect": "Mrs. Peacock",
+    "location": "Ballroom",
+    "crime": "the theft of the Starlight Diamond",
+    "clue": "Blue Fan",
+    "clue_detail": "The blue fan has delicate, hand-painted scenes of a midnight garden, and it bears a small monogram 'P' in one corner.",
+    "logic": "The Blue Fan belongs to Mrs. Peacock."
+  },
+  {
+    "id": 25,
+    "suspect": "Dr. Black",
+    "location": "Billiard Room",
+    "crime": "the theft of the ancient Billiard Room Trophy, a symbol of local sporting supremacy",
+    "clue": "Surgical Mask",
+    "clue_detail": "The surgical mask is a sterile blue, with a faint trace of antiseptic still clinging to its fabric, and it bears a small, almost imperceptible tear at the left cheek area.",
+    "logic": "The Surgical Mask belongs to Dr. Black."
+  },
+  {
+    "id": 26,
+    "suspect": "Prof. Plum",
+    "location": "Garden",
+    "crime": "the theft of the ancient Botanical Codex",
+    "clue": "Rare Book",
+    "clue_detail": "The rare book, bound in emerald leather, has an intricate floral design on its cover, with a missing page that details a secret garden path.",
+    "logic": "The Rare Book belongs to Prof. Plum."
+  },
+  {
+    "id": 27,
+    "suspect": "Mr. Green",
+    "location": "Garden",
+    "crime": "the theft of the ancient Gilded Scroll",
+    "clue": "Green Tie",
+    "clue_detail": "A vibrant green silk tie, slightly tangled with thorny rose vines, bearing a unique pattern of golden thread woven into its fabric.",
+    "logic": "The Green Tie belongs to Mr. Green."
+  },
+  {
+    "id": 28,
+    "suspect": "Count Victor",
+    "location": "Garden",
+    "crime": "the theft of the ancient Garden Key, which unlocks the secret chamber beneath the Garden of Statues",
+    "clue": "Velvet Cape",
+    "clue_detail": "The velvet cape is midnight black, with a shimmer of silver threads weaving through its fabric, and it carries the faint scent of jasmine and wet earth, common to Count Victor's personal fragrance.",
+    "logic": "The Velvet Cape belongs to Count Victor."
+  },
+  {
+    "id": 29,
+    "suspect": "Mr. Green",
+    "location": "Library",
+    "crime": "the theft of the ancient Scribe's Codex",
+    "clue": "Green Fabric",
+    "clue_detail": "A small, emerald green fabric fragment, intricately woven with gold threads, caught on a sharp edge of an old book.",
+    "logic": "The Green Fabric belongs to Mr. Green."
+  },
+  {
+    "id": 30,
+    "suspect": "General Rust",
+    "location": "Conservatory",
+    "crime": "the theft of the Royal Map, which details hidden treasures and strategic military locations throughout the kingdom",
+    "clue": "Old Map",
+    "clue_detail": "The Old Map is worn along the edges, with faded ink markings and a tear in the lower right corner revealing a small, stained piece of parchment underneath",
+    "logic": "The Old Map belongs to General Rust."
+  },
+  {
+    "id": 31,
+    "suspect": "General Rust",
+    "location": "Library",
+    "crime": "the theft of the Royal Map of Lost Kingdoms",
+    "clue": "Old Map",
+    "clue_detail": "The old map is tattered with age, yellowed and faded, with a large tear running diagonally across the Western territories, revealing the faint outline of a hidden symbol beneath.",
+    "logic": "The Old Map belongs to General Rust."
+  },
+  {
+    "id": 32,
+    "suspect": "Count Victor",
+    "location": "Library",
+    "crime": "the theft of the ancient Scribe's Codex, an invaluable manuscript from the 15th century",
+    "clue": "Cane with Bat Head",
+    "clue_detail": "The cane has a polished black bat head, its eyes made of obsidian chips, which casts a shadowy glare under the library's dim lighting",
+    "logic": "The Cane with Bat Head belongs to Count Victor."
+  },
+  {
+    "id": 33,
+    "suspect": "Prof. Plum",
+    "location": "Billiard Room",
+    "crime": "the theft of the ancient Scriptorium Codex",
+    "clue": "Purple Ink",
+    "clue_detail": "A small, dried droplet of purple ink clings to the edge of an antique letter opener, its color standing out against the rich mahogany of the Billiard Room's furnishings.",
+    "logic": "The Purple Ink belongs to Prof. Plum."
+  },
+  {
+    "id": 34,
+    "suspect": "Col. Mustard",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient Scepter of Eldoria",
+    "clue": "Yellow Glove",
+    "clue_detail": "The yellow glove is stained with a peculiar green substance and has a small tear near the thumb, as if it struggled with a thorny bush.",
+    "logic": "The Yellow Glove belongs to Col. Mustard."
+  },
+  {
+    "id": 35,
+    "suspect": "General Rust",
+    "location": "Ballroom",
+    "crime": "the theft of the ancient Iron Crown of Valor",
+    "clue": "Iron Shaving",
+    "clue_detail": "They are fine, metallic shavings that sparkle faintly under the chandelier's light, scattered around the grand iron gates of the Ballroom.",
+    "logic": "The Iron Shaving belongs to General Rust."
+  },
+  {
+    "id": 36,
+    "suspect": "Dr. Black",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient herbal manuscript",
+    "clue": "Surgical Mask",
+    "clue_detail": "The surgical mask is slightly soiled, with traces of herbal oils and a small, barely noticeable scratch on the blue surgical tape holding the sides together.",
+    "logic": "The Surgical Mask belongs to Dr. Black."
+  },
+  {
+    "id": 37,
+    "suspect": "Col. Mustard",
+    "location": "Attic",
+    "crime": "the theft of the ancient Jade Amulet",
+    "clue": "Revolver Shell",
+    "clue_detail": "The revolver shell is a shiny, brass casing, slightly tarnished at the rim, and it bears faint traces of soot around its base.",
+    "logic": "The Revolver Shell belongs to Col. Mustard."
+  },
+  {
+    "id": 38,
+    "suspect": "Madame Rose",
+    "location": "Library",
+    "crime": "the theft of a rare, ancient book on esoteric knowledge",
+    "clue": "Tarot Card",
+    "clue_detail": "A tarot card, the Death card, lies face up with its intricate gothic design and a faint scent of incense lingering on its edges.",
+    "logic": "The Tarot Card belongs to Madame Rose."
+  },
+  {
+    "id": 39,
+    "suspect": "Dr. Black",
+    "location": "Study",
+    "crime": "the theft of a rare ancient manuscript that holds the secrets to a lost civilization",
+    "clue": "Black Notebook",
+    "clue_detail": "The Black Notebook has leather-bound edges, stained with what appears to be coffee or ink, and is brimming with cryptic codes and sketches, some of which seem to match the patterns found within the ancient manuscript.",
+    "logic": "The Black Notebook belongs to Dr. Black."
+  },
+  {
+    "id": 40,
+    "suspect": "Prof. Plum",
+    "location": "Library",
+    "crime": "the theft of the ancient Royal Map from the rare book collection",
+    "clue": "Rare Book",
+    "clue_detail": "The rare book, bound in aged leather, lies open on a desk, revealing the missing section where the map was torn out, leaving a rectangular void with the edges still crisp.",
+    "logic": "The Rare Book belongs to Prof. Plum."
+  },
+  {
+    "id": 41,
+    "suspect": "Miss Scarlet",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient Amethyst Crown",
+    "clue": "Red Lipstick",
+    "clue_detail": "A small, shiny lipstick mark was found on the velvet cushion where the Amethyst Crown once rested, left in a bold, crimson hue.",
+    "logic": "The Red Lipstick belongs to Miss Scarlet."
+  },
+  {
+    "id": 42,
+    "suspect": "Lady Grey",
+    "location": "Cellar",
+    "crime": "the theft of the ancient Amulet of Shadows",
+    "clue": "Earl Grey Tea",
+    "clue_detail": "A unique earl grey tea box, its packaging slightly damp and with a faint scratch on the corner, revealing a speck of soil.",
+    "logic": "The Earl Grey Tea belongs to Lady Grey."
+  },
+  {
+    "id": 43,
+    "suspect": "Miss Scarlet",
+    "location": "Kitchen",
+    "crime": "the theft of the ancient Amulet of Azura",
+    "clue": "Ruby Earring",
+    "clue_detail": "The ruby earring is intricately designed with filigree patterns and a small, almost imperceptible, engraving of a star on its back.",
+    "logic": "The Ruby Earring belongs to Miss Scarlet."
+  },
+  {
+    "id": 44,
+    "suspect": "Mrs. Peacock",
+    "location": "Library",
+    "crime": "the theft of the ancient Jade Codex",
+    "clue": "Silver Mirror",
+    "clue_detail": "The silver mirror hangs crookedly on the ornate wooden wall, its surface marred by a peculiar etching of symbols that glow faintly in the dim light of the library.",
+    "logic": "The Silver Mirror belongs to Mrs. Peacock."
+  },
+  {
+    "id": 45,
+    "suspect": "Madame Rose",
+    "location": "Kitchen",
+    "crime": "the theft of the ancient Aztec crystal",
+    "clue": "Tarot Card",
+    "clue_detail": "The tarot card is the 'Moon' card, showing signs of being hastily hidden under a stack of cookbooks, its edges stained with what looks like cooking oil.",
+    "logic": "The Tarot Card belongs to Madame Rose."
+  },
+  {
+    "id": 46,
+    "suspect": "Mr. Green",
+    "location": "Attic",
+    "crime": "the theft of the ancient Scepter of Kings",
+    "clue": "Green Fabric",
+    "clue_detail": "The green fabric, a vibrant emerald silk, is subtly torn at one edge, bearing the distinct pattern of a high-quality embroidery that seems to match the decorative trim on the curtains of the royal chamber.",
+    "logic": "The Green Fabric belongs to Mr. Green."
+  },
+  {
+    "id": 47,
+    "suspect": "Prof. Plum",
+    "location": "Conservatory",
+    "crime": "the theft of the ancient Botanical Codex",
+    "clue": "Broken Glasses",
+    "clue_detail": "They are thick, circular frames with a crack running diagonally across the right lens, scattering fragments of glass on the lush, green moss below.",
+    "logic": "The Broken Glasses belongs to Prof. Plum."
+  },
+  {
+    "id": 48,
+    "suspect": "Count Victor",
+    "location": "Cellar",
+    "crime": "the theft of the ancient Scepter of Eldoria",
+    "clue": "Monocle",
+    "clue_detail": "A monochromatic, circular frame with a subtle, spiraling crack that runs along the left lens, suggesting a history of both elegance and unexpected mishap.",
+    "logic": "The Monocle belongs to Count Victor."
+  },
+  {
+    "id": 49,
+    "suspect": "Lady Grey",
+    "location": "Attic",
+    "crime": "the theft of the ancient Amulet of Aegis",
+    "clue": "Lace Handkerchief",
+    "clue_detail": "The lace handkerchief is adorned with delicate, silver-thread embroidery and has a faint scent of lavender, but it also bears a small, dark stain near one corner.",
+    "logic": "The Lace Handkerchief belongs to Lady Grey."
+  }
+]

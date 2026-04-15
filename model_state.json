@@ -1,0 +1,21 @@
+{
+          "global_objective": {
+            "status":"",
+            "ultimate_goal": ""
+          },
+          "knowledge_graph": {
+            "clues_collected": [],
+            "suspects_identified": [],
+            "locations_analyzed": [
+              ""
+            ]
+          },
+          "interaction_state": {
+            "current_mode": "",
+            "user_sentiment": ""
+          },
+          "forward_looking_plan": {
+            "immediate_next_step": "Pay attention to user query",
+            "guidance_for_response": ""
+          }
+        }
